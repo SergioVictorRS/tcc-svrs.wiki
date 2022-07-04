@@ -2,6 +2,7 @@ Welcome to the tcc-svrs wiki!
 
 Frequência de reuniões: semanal
 
+******
 04/07
 Apresentação da proposta de projeto:
 Combinar o conhecimento de duas áreas de conhecimento da área de aprendizado:
@@ -17,3 +18,4 @@ Existem soluções que utilizam a técnica da repetição espaçada:
 3. Método Pimsleur para aprendizado de idiomas
 
 Problema: todas essas abordagens falham em engajar os usuários de forma que atinjam o estado de fluxo, estado ideal para que a atividade de aprendizado seja realizada de forma subjetivamente satisfatória. O que geralmente acontece é que o usuário destas ferramentas fica entediado muito rapidamente, principalmente considerando que os seres humanos estão cada vez com o chamado "attention span" bastante reduzido devido à necessidade de filtrar informações rapidamente.
+******
