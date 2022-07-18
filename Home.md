@@ -5,6 +5,7 @@ Frequência de reuniões: semanal
 11/07
 
 Objetivo: fazer um estudo da literatura de Piotr Woźniak sobre princípios do SuperMemo e assuntos relacionados
+
 Ação: estudar artigos do site do SuperMemo (e.g. "General Principles of SuperMemo")[1]
 
 ******
