@@ -2,6 +2,11 @@ Welcome to the tcc-svrs wiki!
 
 Frequência de reuniões: semanal
 
+11/07
+
+Objetivo: fazer um estudo da literatura de Piotr Woźniak sobre princípios do SuperMemo e assuntos relacionados
+Ação: estudar artigos do site do SuperMemo (e.g. "General Principles of SuperMemo")[1]
+
 ******
 04/07
 Apresentação da proposta de projeto:
@@ -9,7 +14,7 @@ Combinar o conhecimento de duas áreas de conhecimento da área de aprendizado:
 1. Flow Theory por Mihály Csíkszentmihályi
 2. Curva de esquecimento de Hermann Ebbinghaus --> técnica da repetição espaçada
 
-Ojetivo: desenvolver uma solução que auxilie indivíduos no aprendizado por memorização utilizando a curva de esquecimento citada e considerando
+Objetivo: desenvolver uma solução que auxilie indivíduos no aprendizado por memorização utilizando a curva de esquecimento citada e considerando
 o engajamento do usuário durante o processo de aprendizado.
 
 Existem soluções que utilizam a técnica da repetição espaçada:
@@ -21,3 +26,6 @@ Problema: todas essas abordagens falham em engajar os usuários de forma que ati
 
 Ação: fazer estudo da literatura acerca das abordagens citadas e entender em que princípios se baseia a ferramenta Anki para que possa haver um embasamento melhor sobre a viabilidade da solução proposta.
 ******
+
+Referências
+[1] "General Principles..." (link)
