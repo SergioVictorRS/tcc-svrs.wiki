@@ -2,6 +2,13 @@ Welcome to the tcc-svrs wiki!
 
 Frequência de reuniões: semanal
 
+18/07
+
+Objetivo: encontrar documentos na literatura sobre rank e select (preferencialmente sobre bit vectors)
+Ação: fazer uma busca na internet por artigos relacionados às operações de rank e select em bit vectors
+
+*****
+
 11/07
 
 Objetivo: fazer um estudo da literatura de Piotr Woźniak sobre princípios do SuperMemo e assuntos relacionados
