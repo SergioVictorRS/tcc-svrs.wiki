@@ -1,7 +1,16 @@
 Welcome to the tcc-svrs wiki!
 
 Frequência de reuniões: semanal
-teste
+08/08
+Objetivo: compreender os dois artigos mais recentes sobre Roaring bitmaps ([1] e [2]) e estudar a implementação em C da biblioteca. 
+Ação: 
+1. Fazer um resumo explicativo sobre os artigos citados no objetivo. 
+2. Estudar o código disponível em https://github.com/RoaringBitmap/CRoaring.
+
+01/08
+Ações:
+1. Buscar referências mais antigas sobre rank e select em bitvectors
+2. Procurar implementações de rank e select usando Roaring bitmaps
 
 18/07
 
@@ -37,4 +46,5 @@ Ação: fazer estudo da literatura acerca das abordagens citadas e entender em q
 ******
 
 Referências
-[1] "General Principles..." (link)
+[1] Consistently faster and smaller compressed bitmaps with Roaring (2018) - D. Lemire , G. Ssi-Yan-Kai , O. Kaser - https://arxiv.org/pdf/1603.06549.pdf 
+[2] Better bitmap performance with Roaring bitmaps (2016) - S. Chambi , D. Lemire , O. Kaser , R. Godin - https://arxiv.org/pdf/1402.6407.pdf
