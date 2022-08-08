@@ -1,6 +1,7 @@
 Welcome to the tcc-svrs wiki!
 
 Frequência de reuniões: semanal
+**
 08/08
 Objetivo: compreender os dois artigos mais recentes sobre Roaring bitmaps ([1] e [2]) e estudar a implementação em C da biblioteca. 
 Ação: 
