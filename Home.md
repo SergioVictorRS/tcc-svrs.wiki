@@ -4,7 +4,7 @@ Frequência de reuniões: semanal
 *****************************
 08/08
 Objetivo: compreender os dois artigos mais recentes sobre Roaring bitmaps ([1] e [2]) e estudar a implementação em C da biblioteca. 
-Ação: 
+\n Ações: 
 1. Fazer um resumo explicativo sobre os artigos citados no objetivo. 
 2. Estudar o código disponível em https://github.com/RoaringBitmap/CRoaring.
 
