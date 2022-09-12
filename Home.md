@@ -1,6 +1,19 @@
 Welcome to the tcc-svrs wiki!
 
 Frequência de reuniões: semanal
+05/09
+Objetivos: 
+1. Escrever um script para rodar as execuções dos códigos criados de forma parametrizada
+2. Criar tabela comparando space vs time para RRR e Roaring para a operação de rank
+3. Testar diferentes densidades (0.1% até 50%) , tamanhos de bitvector (10Mbit..100Mbit) e número de operações (até bsize operações). 
+
+*****************************
+15/08
+Objetivos: 
+1. Realizar avaliação endógina das estruturas que permitem as operações de rank e select
+2. Comparar Roaring bitmaps com otimização Run vs sem Run
+3. Clonar repositório da sdsl-lite e rodar RRR-vector https://github.com/simongog/sdsl-lite
+4. Criar bitvectors em Roaring e RRR e comparar rank e select. Comparar os tempos de processamento e uso de memória da estrutura final.
 *****************************
 08/08
 Objetivo: compreender os dois artigos mais recentes sobre Roaring bitmaps ([1] e [2]) e estudar a implementação em C da biblioteca. 
